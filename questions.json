@@ -1,0 +1,22 @@
+{
+  "heading": "G9NZ_Structure Of The Cell-II",
+  "topics": [
+    {
+      "heading": "Structure Of The Cell-II",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "What is cytoplasm? Describe the cytoplasm along with its components: cytosol and cell organelles.",
+           "text_area": "",
+          "answer": ["<b>Cytoplasm:</b> The cytoplasm is the living, dense, semi-fluid substance of the cell that lies between the cell membrane and the nucleus. It is mainly composed of two parts: cytosol and cell organelles.<br><b>Cell organelles:</b> They are specialized structures present in the cytoplasm that perform specific functions necessary for the survival and proper functioning of the cell. They are often called the “Tiny Organs of the Cell.” Each cell organelle has a specific structure and function.<br><b>Cytosol:</b> The cytosol is the semi-fluid part of the cytoplasm in which the cell organelles are suspended. It is mainly composed of water, nutrients, and dissolved gases."]
+        },
+        {
+          "questionNo": 2,
+          "question": "Explain the structure of the nucleus and describe its components, including the nuclear membrane, nucleolus, nucleoplasm, and chromatin.",
+          "text_area": "",
+          "answer": ["The nucleus is a dense, round or oval shaped structure usually located near the center of the protoplasm. It controls the activities of the cell, which is why it is often called the “Brain of the Cell” or “Control room of the Cell”.<br>It is surrounded by a double-layered covering called the nuclear membrane. It contains nuclear pores, which allow the exchange of materials between the nucleoplasm (fluid-like substance inside the nucleus) and the cytoplasm.<br>The nucleus contains genetic material in the form of chromatin, which is made up of DNA (deoxyribonucleic acid) molecules and proteins. DNA carries hereditary information that is passed from parents to the next generation in the form of genes. Genes are functional segments of DNA responsible for specific characteristics.<br>During divisions, the chromatin condenses to form rod-shaped, visible structures known as chromosomes.<br>The nucleus also contains one or more small, round bodies called nucleolus. It is also known as the “factory of ribosomes” because ribosomes are made here.<br>After being formed, they move out into the cytoplasm."]
+        }
+      ]
+    }
+  ]
+}
